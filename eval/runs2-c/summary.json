@@ -1,0 +1,1398 @@
+{
+  "aggregate": {
+    "fixed": {
+      "best_score_mean": 0.7787,
+      "best_score_std": 0.0732,
+      "dominant_family_share_mean": 0.524,
+      "family_count_mean": 4.778,
+      "improvements_mean": 5.444,
+      "loc_changed_mean": 24.19,
+      "n": 9
+    },
+    "fixedw5": {
+      "best_score_mean": 0.7789,
+      "best_score_std": 0.0738,
+      "dominant_family_share_mean": 0.571,
+      "family_count_mean": 4.667,
+      "improvements_mean": 5.556,
+      "loc_changed_mean": 24.38,
+      "n": 9
+    },
+    "fixedw8": {
+      "best_score_mean": 0.7761,
+      "best_score_std": 0.0761,
+      "dominant_family_share_mean": 0.479,
+      "family_count_mean": 4.889,
+      "improvements_mean": 4.444,
+      "loc_changed_mean": 24.09,
+      "n": 9
+    }
+  },
+  "results": [
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-30",
+        "best_score": 0.649516,
+        "best_score_improvements": 4,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 5,
+          "2": 5,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 5
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.6333,
+        "families": [
+          "baseline",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 4,
+        "family_entropy": 1.0568,
+        "improvements_by_type": {
+          "explorer": 2,
+          "optimizer": 2
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 21.43,
+        "loc_changed_median": 21,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "policy": "fixedw5",
+      "run_dir": "eval/runs2-c/modes-easy-fixedw5-s1",
+      "seed": 1,
+      "task": "modes-easy"
+    },
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-25",
+        "best_score": 0.782587,
+        "best_score_improvements": 8,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 5,
+          "2": 5,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 5
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.5,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.1217,
+        "improvements_by_type": {
+          "explorer": 3,
+          "optimizer": 5
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 21.7,
+        "loc_changed_median": 21,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "policy": "fixedw5",
+      "run_dir": "eval/runs2-c/modes-easy-fixedw5-s2",
+      "seed": 2,
+      "task": "modes-easy"
+    },
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-26",
+        "best_score": 0.72999,
+        "best_score_improvements": 5,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 5,
+          "2": 5,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 5
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.5,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random"
+        ],
+        "family_count": 4,
+        "family_entropy": 1.215,
+        "improvements_by_type": {
+          "explorer": 1,
+          "optimizer": 4
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 21.83,
+        "loc_changed_median": 21,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "policy": "fixedw5",
+      "run_dir": "eval/runs2-c/modes-easy-fixedw5-s3",
+      "seed": 3,
+      "task": "modes-easy"
+    },
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-12",
+        "best_score": 0.644212,
+        "best_score_improvements": 4,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 8,
+          "2": 8,
+          "3": 8,
+          "4": 6
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.6333,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.1205,
+        "improvements_by_type": {
+          "explorer": 3,
+          "optimizer": 1
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 21.27,
+        "loc_changed_median": 21,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "policy": "fixedw8",
+      "run_dir": "eval/runs2-c/modes-easy-fixedw8-s1",
+      "seed": 1,
+      "task": "modes-easy"
+    },
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-9",
+        "best_score": 0.782667,
+        "best_score_improvements": 4,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 8,
+          "2": 8,
+          "3": 8,
+          "4": 6
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.4667,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.311,
+        "improvements_by_type": {
+          "explorer": 3,
+          "optimizer": 1
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 21.87,
+        "loc_changed_median": 23,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "policy": "fixedw8",
+      "run_dir": "eval/runs2-c/modes-easy-fixedw8-s2",
+      "seed": 2,
+      "task": "modes-easy"
+    },
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-26",
+        "best_score": 0.708706,
+        "best_score_improvements": 3,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 8,
+          "2": 8,
+          "3": 8,
+          "4": 6
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.3,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.5496,
+        "improvements_by_type": {
+          "explorer": 1,
+          "optimizer": 2
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 21.8,
+        "loc_changed_median": 23,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "policy": "fixedw8",
+      "run_dir": "eval/runs2-c/modes-easy-fixedw8-s3",
+      "seed": 3,
+      "task": "modes-easy"
+    },
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-30",
+        "best_score": 0.649516,
+        "best_score_improvements": 4,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 5,
+          "2": 5,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 5
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.6333,
+        "families": [
+          "baseline",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 4,
+        "family_entropy": 1.0568,
+        "improvements_by_type": {
+          "explorer": 2,
+          "optimizer": 2
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 21.43,
+        "loc_changed_median": 21,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "policy": "fixed",
+      "run_dir": "eval/runs2-c/modes-easy-fixed-s1",
+      "seed": 1,
+      "task": "modes-easy"
+    },
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-25",
+        "best_score": 0.782587,
+        "best_score_improvements": 8,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 5,
+          "2": 5,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 5
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.5,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.1217,
+        "improvements_by_type": {
+          "explorer": 3,
+          "optimizer": 5
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 21.7,
+        "loc_changed_median": 21,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "policy": "fixed",
+      "run_dir": "eval/runs2-c/modes-easy-fixed-s2",
+      "seed": 2,
+      "task": "modes-easy"
+    },
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-26",
+        "best_score": 0.72999,
+        "best_score_improvements": 5,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 5,
+          "2": 5,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 5
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.5,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random"
+        ],
+        "family_count": 4,
+        "family_entropy": 1.215,
+        "improvements_by_type": {
+          "explorer": 1,
+          "optimizer": 4
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 21.83,
+        "loc_changed_median": 21,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "policy": "fixed",
+      "run_dir": "eval/runs2-c/modes-easy-fixed-s3",
+      "seed": 3,
+      "task": "modes-easy"
+    },
+    {
+      "metrics": {
+        "agents_done": 40,
+        "agents_scored": 40,
+        "agents_total": 40,
+        "best_agent": "researcher-36",
+        "best_score": 0.784681,
+        "best_score_improvements": 7,
+        "budget": 40,
+        "depth_histogram": {
+          "1": 5,
+          "2": 5,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 5,
+          "7": 5,
+          "8": 5
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.625,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.1526,
+        "improvements_by_type": {
+          "explorer": 2,
+          "optimizer": 5
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 27.6,
+        "loc_changed_median": 27,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "policy": "fixedw5",
+      "run_dir": "eval/runs2-c/modes-hard-fixedw5-s1",
+      "seed": 1,
+      "task": "modes-hard"
+    },
+    {
+      "metrics": {
+        "agents_done": 40,
+        "agents_scored": 40,
+        "agents_total": 40,
+        "best_agent": "researcher-6",
+        "best_score": 0.791932,
+        "best_score_improvements": 2,
+        "budget": 40,
+        "depth_histogram": {
+          "1": 5,
+          "2": 5,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 5,
+          "7": 5,
+          "8": 5
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.625,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "surrogate"
+        ],
+        "family_count": 4,
+        "family_entropy": 1.0685,
+        "improvements_by_type": {
+          "explorer": 1,
+          "optimizer": 1
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 27.9,
+        "loc_changed_median": 29,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "policy": "fixedw5",
+      "run_dir": "eval/runs2-c/modes-hard-fixedw5-s2",
+      "seed": 2,
+      "task": "modes-hard"
+    },
+    {
+      "metrics": {
+        "agents_done": 40,
+        "agents_scored": 40,
+        "agents_total": 40,
+        "best_agent": "researcher-18",
+        "best_score": 0.888396,
+        "best_score_improvements": 6,
+        "budget": 40,
+        "depth_histogram": {
+          "1": 5,
+          "2": 5,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 5,
+          "7": 5,
+          "8": 5
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.7,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.0034,
+        "improvements_by_type": {
+          "explorer": 3,
+          "optimizer": 3
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 27.7,
+        "loc_changed_median": 27,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "policy": "fixedw5",
+      "run_dir": "eval/runs2-c/modes-hard-fixedw5-s3",
+      "seed": 3,
+      "task": "modes-hard"
+    },
+    {
+      "metrics": {
+        "agents_done": 40,
+        "agents_scored": 40,
+        "agents_total": 40,
+        "best_agent": "researcher-25",
+        "best_score": 0.785458,
+        "best_score_improvements": 4,
+        "budget": 40,
+        "depth_histogram": {
+          "1": 8,
+          "2": 8,
+          "3": 8,
+          "4": 8,
+          "5": 8
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.6,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.1621,
+        "improvements_by_type": {
+          "explorer": 2,
+          "optimizer": 2
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 27.0,
+        "loc_changed_median": 27,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "policy": "fixedw8",
+      "run_dir": "eval/runs2-c/modes-hard-fixedw8-s1",
+      "seed": 1,
+      "task": "modes-hard"
+    },
+    {
+      "metrics": {
+        "agents_done": 40,
+        "agents_scored": 40,
+        "agents_total": 40,
+        "best_agent": "researcher-17",
+        "best_score": 0.791778,
+        "best_score_improvements": 3,
+        "budget": 40,
+        "depth_histogram": {
+          "1": 8,
+          "2": 8,
+          "3": 8,
+          "4": 8,
+          "5": 8
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.45,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.396,
+        "improvements_by_type": {
+          "explorer": 1,
+          "optimizer": 2
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 27.5,
+        "loc_changed_median": 29,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "policy": "fixedw8",
+      "run_dir": "eval/runs2-c/modes-hard-fixedw8-s2",
+      "seed": 2,
+      "task": "modes-hard"
+    },
+    {
+      "metrics": {
+        "agents_done": 40,
+        "agents_scored": 40,
+        "agents_total": 40,
+        "best_agent": "researcher-31",
+        "best_score": 0.884345,
+        "best_score_improvements": 6,
+        "budget": 40,
+        "depth_histogram": {
+          "1": 8,
+          "2": 8,
+          "3": 8,
+          "4": 8,
+          "5": 8
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.475,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.3383,
+        "improvements_by_type": {
+          "explorer": 3,
+          "optimizer": 3
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 27.3,
+        "loc_changed_median": 27,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "policy": "fixedw8",
+      "run_dir": "eval/runs2-c/modes-hard-fixedw8-s3",
+      "seed": 3,
+      "task": "modes-hard"
+    },
+    {
+      "metrics": {
+        "agents_done": 40,
+        "agents_scored": 40,
+        "agents_total": 40,
+        "best_agent": "researcher-25",
+        "best_score": 0.785458,
+        "best_score_improvements": 4,
+        "budget": 40,
+        "depth_histogram": {
+          "1": 8,
+          "2": 8,
+          "3": 8,
+          "4": 8,
+          "5": 8
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.6,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.1621,
+        "improvements_by_type": {
+          "explorer": 2,
+          "optimizer": 2
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 27.0,
+        "loc_changed_median": 27,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "policy": "fixed",
+      "run_dir": "eval/runs2-c/modes-hard-fixed-s1",
+      "seed": 1,
+      "task": "modes-hard"
+    },
+    {
+      "metrics": {
+        "agents_done": 40,
+        "agents_scored": 40,
+        "agents_total": 40,
+        "best_agent": "researcher-17",
+        "best_score": 0.791778,
+        "best_score_improvements": 3,
+        "budget": 40,
+        "depth_histogram": {
+          "1": 8,
+          "2": 8,
+          "3": 8,
+          "4": 8,
+          "5": 8
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.45,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.396,
+        "improvements_by_type": {
+          "explorer": 1,
+          "optimizer": 2
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 27.5,
+        "loc_changed_median": 29,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "policy": "fixed",
+      "run_dir": "eval/runs2-c/modes-hard-fixed-s2",
+      "seed": 2,
+      "task": "modes-hard"
+    },
+    {
+      "metrics": {
+        "agents_done": 40,
+        "agents_scored": 40,
+        "agents_total": 40,
+        "best_agent": "researcher-31",
+        "best_score": 0.884345,
+        "best_score_improvements": 6,
+        "budget": 40,
+        "depth_histogram": {
+          "1": 8,
+          "2": 8,
+          "3": 8,
+          "4": 8,
+          "5": 8
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.475,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.3383,
+        "improvements_by_type": {
+          "explorer": 3,
+          "optimizer": 3
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 27.3,
+        "loc_changed_median": 27,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "policy": "fixed",
+      "run_dir": "eval/runs2-c/modes-hard-fixed-s3",
+      "seed": 3,
+      "task": "modes-hard"
+    },
+    {
+      "metrics": {
+        "agents_done": 36,
+        "agents_scored": 36,
+        "agents_total": 36,
+        "best_agent": "researcher-23",
+        "best_score": 0.718576,
+        "best_score_improvements": 4,
+        "budget": 36,
+        "depth_histogram": {
+          "1": 5,
+          "2": 5,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 5,
+          "7": 5,
+          "8": 1
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.5278,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.2523,
+        "improvements_by_type": {
+          "explorer": 2,
+          "optimizer": 2
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 23.72,
+        "loc_changed_median": 23,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "policy": "fixedw5",
+      "run_dir": "eval/runs2-c/modes-wide-fixedw5-s1",
+      "seed": 1,
+      "task": "modes-wide"
+    },
+    {
+      "metrics": {
+        "agents_done": 36,
+        "agents_scored": 36,
+        "agents_total": 36,
+        "best_agent": "researcher-27",
+        "best_score": 0.870374,
+        "best_score_improvements": 8,
+        "budget": 36,
+        "depth_histogram": {
+          "1": 5,
+          "2": 5,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 5,
+          "7": 5,
+          "8": 1
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.5,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.3313,
+        "improvements_by_type": {
+          "explorer": 3,
+          "optimizer": 5
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 23.83,
+        "loc_changed_median": 23,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "policy": "fixedw5",
+      "run_dir": "eval/runs2-c/modes-wide-fixedw5-s2",
+      "seed": 2,
+      "task": "modes-wide"
+    },
+    {
+      "metrics": {
+        "agents_done": 36,
+        "agents_scored": 36,
+        "agents_total": 36,
+        "best_agent": "researcher-23",
+        "best_score": 0.794423,
+        "best_score_improvements": 6,
+        "budget": 36,
+        "depth_histogram": {
+          "1": 5,
+          "2": 5,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 5,
+          "7": 5,
+          "8": 1
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.5278,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.3022,
+        "improvements_by_type": {
+          "explorer": 2,
+          "optimizer": 4
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 23.72,
+        "loc_changed_median": 23,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "policy": "fixedw5",
+      "run_dir": "eval/runs2-c/modes-wide-fixedw5-s3",
+      "seed": 3,
+      "task": "modes-wide"
+    },
+    {
+      "metrics": {
+        "agents_done": 36,
+        "agents_scored": 36,
+        "agents_total": 36,
+        "best_agent": "researcher-35",
+        "best_score": 0.722134,
+        "best_score_improvements": 6,
+        "budget": 36,
+        "depth_histogram": {
+          "1": 8,
+          "2": 8,
+          "3": 8,
+          "4": 8,
+          "5": 4
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.6667,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.0361,
+        "improvements_by_type": {
+          "explorer": 2,
+          "optimizer": 4
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 23.28,
+        "loc_changed_median": 23,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "policy": "fixedw8",
+      "run_dir": "eval/runs2-c/modes-wide-fixedw8-s1",
+      "seed": 1,
+      "task": "modes-wide"
+    },
+    {
+      "metrics": {
+        "agents_done": 36,
+        "agents_scored": 36,
+        "agents_total": 36,
+        "best_agent": "researcher-29",
+        "best_score": 0.871038,
+        "best_score_improvements": 6,
+        "budget": 36,
+        "depth_histogram": {
+          "1": 8,
+          "2": 8,
+          "3": 8,
+          "4": 8,
+          "5": 4
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.4167,
+        "families": [
+          "baseline",
+          "ensemble",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 4,
+        "family_entropy": 1.2209,
+        "improvements_by_type": {
+          "explorer": 3,
+          "optimizer": 3
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 23.39,
+        "loc_changed_median": 23,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "policy": "fixedw8",
+      "run_dir": "eval/runs2-c/modes-wide-fixedw8-s2",
+      "seed": 2,
+      "task": "modes-wide"
+    },
+    {
+      "metrics": {
+        "agents_done": 36,
+        "agents_scored": 36,
+        "agents_total": 36,
+        "best_agent": "researcher-17",
+        "best_score": 0.794204,
+        "best_score_improvements": 4,
+        "budget": 36,
+        "depth_histogram": {
+          "1": 8,
+          "2": 8,
+          "3": 8,
+          "4": 8,
+          "5": 4
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.3056,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.4957,
+        "improvements_by_type": {
+          "explorer": 2,
+          "optimizer": 2
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 23.44,
+        "loc_changed_median": 23,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "policy": "fixedw8",
+      "run_dir": "eval/runs2-c/modes-wide-fixedw8-s3",
+      "seed": 3,
+      "task": "modes-wide"
+    },
+    {
+      "metrics": {
+        "agents_done": 36,
+        "agents_scored": 36,
+        "agents_total": 36,
+        "best_agent": "researcher-34",
+        "best_score": 0.717871,
+        "best_score_improvements": 9,
+        "budget": 36,
+        "depth_histogram": {
+          "1": 6,
+          "2": 6,
+          "3": 6,
+          "4": 6,
+          "5": 6,
+          "6": 6
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.6389,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.1131,
+        "improvements_by_type": {
+          "explorer": 2,
+          "optimizer": 7
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 23.5,
+        "loc_changed_median": 23,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "policy": "fixed",
+      "run_dir": "eval/runs2-c/modes-wide-fixed-s1",
+      "seed": 1,
+      "task": "modes-wide"
+    },
+    {
+      "metrics": {
+        "agents_done": 36,
+        "agents_scored": 36,
+        "agents_total": 36,
+        "best_agent": "researcher-27",
+        "best_score": 0.870115,
+        "best_score_improvements": 6,
+        "budget": 36,
+        "depth_histogram": {
+          "1": 6,
+          "2": 6,
+          "3": 6,
+          "4": 6,
+          "5": 6,
+          "6": 6
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.4167,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.2663,
+        "improvements_by_type": {
+          "explorer": 3,
+          "optimizer": 3
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 23.72,
+        "loc_changed_median": 23,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "policy": "fixed",
+      "run_dir": "eval/runs2-c/modes-wide-fixed-s2",
+      "seed": 2,
+      "task": "modes-wide"
+    },
+    {
+      "metrics": {
+        "agents_done": 36,
+        "agents_scored": 36,
+        "agents_total": 36,
+        "best_agent": "researcher-14",
+        "best_score": 0.796672,
+        "best_score_improvements": 4,
+        "budget": 36,
+        "depth_histogram": {
+          "1": 6,
+          "2": 6,
+          "3": 6,
+          "4": 6,
+          "5": 6,
+          "6": 6
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.5,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 1.3439,
+        "improvements_by_type": {
+          "explorer": 2,
+          "optimizer": 2
+        },
+        "invalid_agents": [],
+        "loc_changed_mean": 23.72,
+        "loc_changed_median": 23,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "policy": "fixed",
+      "run_dir": "eval/runs2-c/modes-wide-fixed-s3",
+      "seed": 3,
+      "task": "modes-wide"
+    }
+  ]
+}

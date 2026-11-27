@@ -1,0 +1,11 @@
+{
+  "baseline": "main",
+  "budget": 30,
+  "created_at": "2026-11-27T03:27:09+00:00",
+  "repo": "/home/gontommuhammad/projects/swarmresearch/eval/runs2-e/modes-deceptive-fixedw3-s5",
+  "runtime_defaults": {
+    "explorer": "devin",
+    "optimizer": "devin"
+  },
+  "score_direction": "maximize"
+}

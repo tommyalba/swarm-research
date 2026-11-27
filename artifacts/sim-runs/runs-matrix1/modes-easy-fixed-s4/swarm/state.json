@@ -1,0 +1,11 @@
+{
+  "baseline": "main",
+  "budget": 30,
+  "created_at": "2026-11-26T23:54:45+00:00",
+  "repo": "/home/gontommuhammad/projects/swarmresearch/eval/runs-matrix1/modes-easy-fixed-s4",
+  "runtime_defaults": {
+    "explorer": "devin",
+    "optimizer": "devin"
+  },
+  "score_direction": "maximize"
+}

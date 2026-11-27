@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.worktrees/
+
+# Live experiment repos are git repositories themselves (worktree isolation
+# is the experiment). Git cannot track files inside nested repos, so their
+# evidence is exported under artifacts/ by tools/export_artifacts.sh.
+pilot-repo/
+pilot2-repo/
+pilot2-fixed/
+pilot3-repo/
+pilot3-fixed/
+eval/runs*/*/

@@ -1,0 +1,11 @@
+{
+  "baseline": "main",
+  "budget": 30,
+  "created_at": "2026-11-27T00:06:00+00:00",
+  "repo": "/home/gontommuhammad/projects/swarmresearch/eval/runs-ad2-modes/modes-easy-adaptive-s2",
+  "runtime_defaults": {
+    "explorer": "devin",
+    "optimizer": "devin"
+  },
+  "score_direction": "maximize"
+}

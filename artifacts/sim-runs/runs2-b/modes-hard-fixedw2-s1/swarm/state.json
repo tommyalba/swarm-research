@@ -1,0 +1,11 @@
+{
+  "baseline": "main",
+  "budget": 40,
+  "created_at": "2026-11-27T03:30:01+00:00",
+  "repo": "/home/gontommuhammad/projects/swarmresearch/eval/runs2-b/modes-hard-fixedw2-s1",
+  "runtime_defaults": {
+    "explorer": "devin",
+    "optimizer": "devin"
+  },
+  "score_direction": "maximize"
+}

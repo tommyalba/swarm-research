@@ -1,0 +1,11 @@
+{
+  "baseline": "main",
+  "budget": 36,
+  "created_at": "2026-11-26T23:59:24+00:00",
+  "repo": "/home/gontommuhammad/projects/swarmresearch/eval/runs-grid-b/modes-wide-fixedw1-s2",
+  "runtime_defaults": {
+    "explorer": "devin",
+    "optimizer": "devin"
+  },
+  "score_direction": "maximize"
+}

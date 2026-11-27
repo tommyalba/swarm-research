@@ -1,0 +1,274 @@
+{
+  "aggregate": {
+    "adaptive": {
+      "best_score_mean": 0.9855,
+      "best_score_std": 0.064,
+      "dominant_family_share_mean": 0.747,
+      "family_count_mean": 4.2,
+      "improvements_mean": 6.4,
+      "loc_changed_mean": 18.34,
+      "n": 5
+    }
+  },
+  "results": [
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-25",
+        "best_score": 1.005,
+        "best_score_improvements": 7,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 7,
+          "2": 7,
+          "3": 5,
+          "4": 2,
+          "5": 4,
+          "6": 5
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.7333,
+        "families": [
+          "baseline",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 4,
+        "family_entropy": 0.8397,
+        "loc_changed_mean": 18.03,
+        "loc_changed_median": 18,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "policy": "adaptive",
+      "run_dir": "eval/runs-ad2-dec/modes-deceptive-adaptive-s1",
+      "seed": 1,
+      "task": "modes-deceptive"
+    },
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-30",
+        "best_score": 0.984754,
+        "best_score_improvements": 8,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 8,
+          "2": 5,
+          "3": 2,
+          "4": 4,
+          "5": 6,
+          "6": 2,
+          "7": 2,
+          "8": 1
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.8,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random"
+        ],
+        "family_count": 4,
+        "family_entropy": 0.7027,
+        "loc_changed_mean": 18.13,
+        "loc_changed_median": 18,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "policy": "adaptive",
+      "run_dir": "eval/runs-ad2-dec/modes-deceptive-adaptive-s2",
+      "seed": 2,
+      "task": "modes-deceptive"
+    },
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-26",
+        "best_score": 0.949737,
+        "best_score_improvements": 3,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 12,
+          "2": 6,
+          "3": 7,
+          "4": 5
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.7333,
+        "families": [
+          "baseline",
+          "ensemble",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 4,
+        "family_entropy": 0.7761,
+        "loc_changed_mean": 18.33,
+        "loc_changed_median": 18,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "policy": "adaptive",
+      "run_dir": "eval/runs-ad2-dec/modes-deceptive-adaptive-s3",
+      "seed": 3,
+      "task": "modes-deceptive"
+    },
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-24",
+        "best_score": 1.079484,
+        "best_score_improvements": 6,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 12,
+          "2": 2,
+          "3": 4,
+          "4": 6,
+          "5": 6
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.7333,
+        "families": [
+          "baseline",
+          "ensemble",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 4,
+        "family_entropy": 0.82,
+        "loc_changed_mean": 19.07,
+        "loc_changed_median": 19,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "policy": "adaptive",
+      "run_dir": "eval/runs-ad2-dec/modes-deceptive-adaptive-s4",
+      "seed": 4,
+      "task": "modes-deceptive"
+    },
+    {
+      "metrics": {
+        "agents_done": 30,
+        "agents_scored": 30,
+        "agents_total": 30,
+        "best_agent": "researcher-15",
+        "best_score": 0.908626,
+        "best_score_improvements": 8,
+        "budget": 30,
+        "depth_histogram": {
+          "1": 10,
+          "2": 1,
+          "3": 3,
+          "4": 2,
+          "5": 2,
+          "6": 10,
+          "7": 2
+        },
+        "direction": "maximize",
+        "dirty_agents": [],
+        "dominant_family_share": 0.7333,
+        "families": [
+          "baseline",
+          "ensemble",
+          "pattern",
+          "random",
+          "surrogate"
+        ],
+        "family_count": 5,
+        "family_entropy": 0.9322,
+        "loc_changed_mean": 18.13,
+        "loc_changed_median": 18,
+        "locked_file_change_agents": [],
+        "wave_values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "policy": "adaptive",
+      "run_dir": "eval/runs-ad2-dec/modes-deceptive-adaptive-s5",
+      "seed": 5,
+      "task": "modes-deceptive"
+    }
+  ]
+}
