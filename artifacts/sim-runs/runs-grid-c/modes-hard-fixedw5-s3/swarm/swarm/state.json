@@ -1,0 +1,11 @@
+{
+  "baseline": "main",
+  "budget": 40,
+  "created_at": "2026-11-26T23:57:26+00:00",
+  "repo": "/home/gontommuhammad/projects/swarmresearch/eval/runs-grid-c/modes-hard-fixedw5-s3",
+  "runtime_defaults": {
+    "explorer": "devin",
+    "optimizer": "devin"
+  },
+  "score_direction": "maximize"
+}
