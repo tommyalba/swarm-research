@@ -8,7 +8,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 ROOT=$PWD
 
-PILOTS="pilot-repo pilot2-repo pilot2-fixed pilot3-repo pilot3-fixed pilot4-serial pilot5-steered"
+PILOTS="pilot-repo pilot2-repo pilot2-fixed pilot3-repo pilot3-fixed pilot4-serial pilot5-steered pilot6-steered"
 for p in $PILOTS; do
   dest="artifacts/$p"
   rm -rf "$dest"; mkdir -p "$dest"
