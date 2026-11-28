@@ -84,8 +84,8 @@ def fig_families():
     data = [
         ("fixedw3", 1, "#d62728"),
         ("fixedw3-serial", 1, "#ff7f0e"),
-        ("fixedw3-steered", None, "#2ca02c"),  # filled after blind relabel
-        ("adaptive", 3, "#1f77b4"),
+        ("fixedw3-steered", 2, "#2ca02c"),
+        ("adaptive bundle", 3, "#1f77b4"),
     ]
     fig, ax = plt.subplots(figsize=(5.4, 3.6))
     names = [d[0] for d in data]
