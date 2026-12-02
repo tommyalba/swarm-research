@@ -1,6 +1,6 @@
 # SwarmResearch replication harness
 
-Instrumented control plane (`swarmctl.py`) for population-search experiments over LLM agents: git-worktree isolation per agent, append-only ledgers, locked evaluators, deterministic metric collection, and invalid-run exclusion. Companion paper: *Instrumented verification of adaptive fan-out in LLM multi-agent search* (`paper/draft_v1.md`, `paper/main.tex`).
+Instrumented control plane (`swarmctl.py`) for population-search experiments over LLM agents: git-worktree isolation per agent, append-only ledgers, locked evaluators, deterministic metric collection, and invalid-run exclusion. Companion paper: *Instrumented verification of adaptive fan-out in LLM multi-agent search* (`paper/main.pdf`, `paper/main.tex`).
 
 ## Layout
 
